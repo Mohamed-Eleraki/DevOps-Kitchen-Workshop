@@ -19,6 +19,7 @@ This section includes hands-on workshops and guides for AWS services such as S3 
 - Advanced Multi-AZ RDS deployment
 - DevSecOps Checkov scanning lab
 - AWS backend for HashiCorp Cloud Platform (HCP)
+- Forward Proxy on AWS (Squid)
 
 
 Explore the pages in the sidebar to get started.
