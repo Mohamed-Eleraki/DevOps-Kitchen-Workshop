@@ -40,6 +40,6 @@ using the terraform destroy command)_ even if the bucket is not empty.
 
 ## Code Sample:
 
-- [Day Two sample/video](https://www.youtube.com/watch?v=CyaJXc78uP0&t=2101s)
-- [Day Two sample/Blog](https://eraki.hashnode.dev/aws-s3bucket-lifecycle-terraform-project-09#heading-terraform-resources-code-steps)
-- [Day Two sample/Storage Classes](https://www.canva.com/design/DAGFZObbdpk/ltK0rRtQ2cAquMCk0fgrEw/edit)
+- [Day Three sample/video](https://www.youtube.com/watch?v=CyaJXc78uP0&t=2101s)
+- [Day Three sample/Blog](https://eraki.hashnode.dev/aws-s3bucket-lifecycle-terraform-project-09#heading-terraform-resources-code-steps)
+- [Day Three sample/Storage Classes](https://www.canva.com/design/DAGFZObbdpk/ltK0rRtQ2cAquMCk0fgrEw/edit)
