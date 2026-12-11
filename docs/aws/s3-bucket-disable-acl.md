@@ -49,8 +49,8 @@ the below requirements specifications.
 3. Prefer to use variables.
 <br>
 
-## References:
+## Code Sample:
 
-1. [What is AWS Lambda? - AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
-2. [\[AWS\] Lambda - S3 Trigger + Terraform Project 10](https://eraki.hashnode.dev/aws-lambda-s3-trigger-terraform-project-10#heading-the-architecture-design-diagram)
-3. [\[AWS\] Lambda Concepts Essentials](https://eraki.hashnode.dev/aws-lambda-concepts-essentials#heading-synchronous-invocation)
+- [Day Two sample/video](https://www.youtube.com/watch?v=CyaJXc78uP0&t=2101s)
+- [Day Two sample/Blog](https://eraki.hashnode.dev/aws-s3bucket-lifecycle-terraform-project-09#heading-terraform-resources-code-steps)
+- [Day Two sample/Storage Classes](https://www.canva.com/design/DAGFZObbdpk/ltK0rRtQ2cAquMCk0fgrEw/edit)
