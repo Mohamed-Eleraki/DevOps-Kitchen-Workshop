@@ -51,6 +51,4 @@ the below requirements specifications.
 
 ## Code Sample:
 
-- [Day Two sample/video](https://www.youtube.com/watch?v=CyaJXc78uP0&t=2101s)
-- [Day Two sample/Blog](https://eraki.hashnode.dev/aws-s3bucket-lifecycle-terraform-project-09#heading-terraform-resources-code-steps)
-- [Day Two sample/Storage Classes](https://www.canva.com/design/DAGFZObbdpk/ltK0rRtQ2cAquMCk0fgrEw/edit)
+- [AWS Disable ACL Docs](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ensure-object-ownership.html)
