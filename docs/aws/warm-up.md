@@ -17,4 +17,6 @@ specifications.
 3. Preferred to use variables.
 <br><br>
 
+## References:
 
+- [AWS VPC](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)
