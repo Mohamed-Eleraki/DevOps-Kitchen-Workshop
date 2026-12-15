@@ -92,6 +92,7 @@ nav:
           - Lambda Function - URL Invoking: aws/lambda-url-invoking.md
           - Backend - HCP: aws/aws-backend-hcp.md
           - AWS Pipeline: aws/devsecops-checkov.md
+          - Forward Proxy on AWS: aws/forward-proxy-on-aws.md
 
       - CircleCI:
           - Overview: CircleCi/index.md
