@@ -1,5 +1,5 @@
 # _#week_twentysix_ - Forward Proxy On AWS
-## _Forward Proxy on AWS and prove the difference between Forward Proxy and Nat Gateway_
+## _Forward Proxy on AWS_
 
 <br>
 
@@ -40,9 +40,10 @@ After building, prove the following and attach screenshots or command output:
 <br>
 
 **Bonus**
-- Build an architecture diagram of the deployment resources, including the request and response paths.
-- Build a personal document consisting of what you learned with deep details and resources _i.e. this will assist you to get back and refresh your knowledge later._
-- Write a Bash script that installs and configures Squid on a fresh instance, so the setup can be repeated in one command. 
+
+1. Build an architecture diagram of the deployment resources, including the request and response paths.
+2. Build a personal document consisting of what you learned with deep details and resources _i.e. this will assist you to get back and refresh your knowledge later._
+3. Write a Bash script that installs and configures Squid on a fresh instance, so the setup can be repeated in one command. 
 
 <br>
 
@@ -50,4 +51,4 @@ After building, prove the following and attach screenshots or command output:
 
 - [Squid configuration reference](http://www.squid-cache.org/Doc/config/): ACLs, `http_access`, caching, and logs
 - [Squid Wiki: Configuration Examples](https://wiki.squid-cache.org/ConfigExamples): ready-made ACL and caching examples
-- [NAT Gateway vs Forward Proxy: Squid Setup on AWS](https://omar-blogs.hashnode.dev/aws-nat-gateway-vs-forward-proxy-understanding-the-difference-and-building-a-squid-forward-proxy-on-aws)]
+- [NAT Gateway vs Forward Proxy: Squid Setup on AWS](https://omar-blogs.hashnode.dev/aws-nat-gateway-vs-forward-proxy-understanding-the-difference-and-building-a-squid-forward-proxy-on-aws)
